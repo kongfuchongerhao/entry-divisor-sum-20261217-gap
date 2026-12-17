@@ -142,6 +142,7 @@ def _sigma_from_factors(factors):
 
 
 def sigma(n):
+    """Sum of all positive divisors of n (sigma(1) = 1 by convention)."""
     if n == 1:
         return 1
     answer = 1
